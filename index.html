@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Frontend Developer Portfolio — Creative developer specializing in React, JavaScript, and modern UI design." />
+  <title>Dev Portfolio | Frontend Developer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ════════ CURSOR ════════ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ════════ NAV ════════ -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" id="navLogo">
+        <span class="logo-bracket">&lt;</span>Suleman Ahmed<span class="logo-slash">/</span><span
+          class="logo-bracket">&gt;</span>
+      </a>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about" class="nav__link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav__link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav__link" data-section="projects">Projects</a></li>
+        <li><a href="#contact" class="nav__link" data-section="contact">Contact</a></li>
+        <li>
+          <a href="#contact" class="btn btn--sm btn--primary nav__cta">Hire Me</a>
+        </li>
+      </ul>
+
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ════════ HERO ════════ -->
+  <section class="hero" id="hero">
+    <!-- Animated blobs -->
+    <div class="blob blob--1"></div>
+    <div class="blob blob--2"></div>
+    <div class="blob blob--3"></div>
+    <!-- Grid overlay -->
+    <div class="hero__grid"></div>
+
+    <div class="hero__content">
+      <div class="hero__badge reveal-fade-up">
+        <span class="badge__dot"></span>
+        Available for work
+      </div>
+
+      <h1 class="hero__headline reveal-fade-up delay-1">
+        I build <span class="hero__typed" id="typedText"></span><span class="cursor-blink">|</span>
+      </h1>
+
+      <p class="hero__subtitle reveal-fade-up delay-2">
+        Frontend Developer crafting high-performance web experiences with
+        <em>clean code</em>, modern tooling, and pixel-perfect design.
+      </p>
+
+      <div class="hero__actions reveal-fade-up delay-3">
+        <a href="#projects" class="btn btn--primary btn--lg magnetic" id="viewWork">
+          View My Work
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <a href="#contact" class="btn btn--outline btn--lg">Let's Talk</a>
+      </div>
+
+      <div class="hero__stats reveal-fade-up delay-4">
+        <div class="stat">
+          <span class="stat__num counter" data-target="12">0</span>
+          <span class="stat__label">Projects Built</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num counter" data-target="3">0</span>
+          <span class="stat__label">Years Learning</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num counter" data-target="8">0</span>
+          <span class="stat__label">Tech Mastered</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__visual reveal-fade-left delay-2">
+      <div class="avatar__wrapper">
+        <div class="avatar__ring avatar__ring--1"></div>
+        <div class="avatar__ring avatar__ring--2"></div>
+        <div class="avatar__ring avatar__ring--3"></div>
+        <img src="avatar.png" alt="Developer avatar" class="avatar__img" />
+        <!-- Floating tech badges -->
+        <div class="float-badge float-badge--react">
+          <i class="fa-brands fa-react"></i> React
+        </div>
+        <div class="float-badge float-badge--js">
+          <i class="fa-brands fa-js"></i> JS
+        </div>
+        <div class="float-badge float-badge--git">
+          <i class="fa-brands fa-git-alt"></i> Git
+        </div>
+        <div class="float-badge float-badge--css">
+          <i class="fa-brands fa-css3-alt"></i> CSS3
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll" aria-label="Scroll down">
+      <span class="scroll__dot"></span>
+    </a>
+  </section>
+
+  <!-- ════════ ABOUT ════════ -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section__header reveal-fade-up">
+        <span class="section__tag">Who I Am</span>
+        <h2 class="section__title">About Me</h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__card reveal-fade-right">
+          <div class="about__card-inner">
+            <div class="about__icon">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <h3>Frontend Focus</h3>
+            <p>I specialize in building beautiful, interactive interfaces using modern HTML, CSS, and JavaScript. Every
+              pixel matters to me.</p>
+          </div>
+        </div>
+
+        <div class="about__card reveal-fade-up delay-1">
+          <div class="about__card-inner">
+            <div class="about__icon">
+              <i class="fa-solid fa-mobile-screen"></i>
+            </div>
+            <h3>Responsive First</h3>
+            <p>Every project I build works flawlessly on all screen sizes — from small phones to wide desktop monitors.
+            </p>
+          </div>
+        </div>
+
+        <div class="about__card reveal-fade-left delay-2">
+          <div class="about__card-inner">
+            <div class="about__icon">
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+            <h3>Performance Driven</h3>
+            <p>Clean code, optimized assets, and fast load times. I care deeply about the user experience beyond just
+              aesthetics.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about__story reveal-fade-up delay-1">
+        <div class="about__text">
+          <h3>My Journey</h3>
+          <p>
+            I'm a self-driven frontend developer who's been obsessed with the web for 3+ years.
+            I started with HTML and CSS, leveled up through JavaScript, and now I'm building
+            full-fledged apps with React and integrating real APIs.
+          </p>
+          <p>
+            My goal is simple: join a team where I can grow fast, ship real products,
+            and keep learning every single day. I believe in <strong>proof over promises</strong> —
+            which is why every project in my portfolio has real functionality, not just UI mockups.
+          </p>
+          <div class="about__tags">
+            <span class="tag">Problem Solver</span>
+            <span class="tag">Fast Learner</span>
+            <span class="tag">Detail-Oriented</span>
+            <span class="tag">Team Player</span>
+            <span class="tag">Open Source</span>
+          </div>
+        </div>
+        <div class="about__tools">
+          <h3>Dev Environment</h3>
+          <div class="tool__list">
+            <div class="tool__item">
+              <i class="fa-brands fa-github"></i>
+              <div>
+                <strong>GitHub</strong>
+                <span>Version control & collaboration</span>
+              </div>
+            </div>
+            <div class="tool__item">
+              <i class="fa-solid fa-terminal"></i>
+              <div>
+                <strong>VS Code</strong>
+                <span>Primary editor</span>
+              </div>
+            </div>
+            <div class="tool__item">
+              <i class="fa-solid fa-bug"></i>
+              <div>
+                <strong>Browser DevTools</strong>
+                <span>Debug, profile, test</span>
+              </div>
+            </div>
+            <div class="tool__item">
+              <i class="fa-brands fa-npm"></i>
+              <div>
+                <strong>npm / Vite</strong>
+                <span>Build tooling</span>
+              </div>
+            </div>
+            <div class="tool__item">
+              <i class="fa-solid fa-cloud"></i>
+              <div>
+                <strong>Vercel / Netlify</strong>
+                <span>Deployment & hosting</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ SKILLS ════════ -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section__header reveal-fade-up">
+        <span class="section__tag">What I Know</span>
+        <h2 class="section__title">Skills & Tech Stack</h2>
+      </div>
+
+      <div class="skills__layout">
+        <div class="skills__bars reveal-fade-right">
+          <h3 class="skills__subtitle">Proficiency</h3>
+          <div class="skill-bar__wrap">
+            <div class="skill-bar" data-skill="HTML & CSS" data-level="92">
+              <div class="skill-bar__header">
+                <span>HTML & CSS</span><span class="skill-pct">92%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" style="--level: 92%"></div>
+              </div>
+            </div>
+            <div class="skill-bar" data-skill="JavaScript (ES6+)" data-level="78">
+              <div class="skill-bar__header">
+                <span>JavaScript (ES6+)</span><span class="skill-pct">78%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" style="--level: 78%"></div>
+              </div>
+            </div>
+            <div class="skill-bar" data-skill="React" data-level="65">
+              <div class="skill-bar__header">
+                <span>React</span><span class="skill-pct">65%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" style="--level: 65%"></div>
+              </div>
+            </div>
+            <div class="skill-bar" data-skill="Git & GitHub" data-level="80">
+              <div class="skill-bar__header">
+                <span>Git & GitHub</span><span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" style="--level: 80%"></div>
+              </div>
+            </div>
+            <div class="skill-bar" data-skill="Responsive Design" data-level="88">
+              <div class="skill-bar__header">
+                <span>Responsive Design</span><span class="skill-pct">88%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" style="--level: 88%"></div>
+              </div>
+            </div>
+            <div class="skill-bar" data-skill="Fetch API / REST" data-level="70">
+              <div class="skill-bar__header">
+                <span>Fetch API / REST</span><span class="skill-pct">70%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" style="--level: 70%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills__badges reveal-fade-left delay-1">
+          <h3 class="skills__subtitle">Tech Stack</h3>
+          <div class="badge__grid">
+            <div class="tech-badge">
+              <i class="fa-brands fa-html5"></i>
+              <span>HTML5</span>
+            </div>
+            <div class="tech-badge">
+              <i class="fa-brands fa-css3-alt"></i>
+              <span>CSS3</span>
+            </div>
+            <div class="tech-badge">
+              <i class="fa-brands fa-js"></i>
+              <span>JavaScript</span>
+            </div>
+            <div class="tech-badge">
+              <i class="fa-brands fa-react"></i>
+              <span>React</span>
+            </div>
+            <div class="tech-badge">
+              <i class="fa-brands fa-git-alt"></i>
+              <span>Git</span>
+            </div>
+            <div class="tech-badge">
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub</span>
+            </div>
+            <div class="tech-badge">
+              <i class="fa-brands fa-npm"></i>
+              <span>npm</span>
+            </div>
+            <div class="tech-badge">
+              <i class="fa-solid fa-database"></i>
+              <span>REST APIs</span>
+            </div>
+            <div class="tech-badge">
+              <i class="fa-brands fa-figma"></i>
+              <span>Figma</span>
+            </div>
+            <div class="tech-badge">
+              <i class="fa-solid fa-fire"></i>
+              <span>Firebase</span>
+            </div>
+            <div class="tech-badge">
+              <i class="fa-solid fa-wind"></i>
+              <span>Tailwind</span>
+            </div>
+            <div class="tech-badge">
+              <i class="fa-solid fa-bolt"></i>
+              <span>Vite</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ PROJECTS ════════ -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section__header reveal-fade-up">
+        <span class="section__tag">What I've Built</span>
+        <h2 class="section__title">Featured Projects</h2>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter__tabs reveal-fade-up delay-1" id="filterTabs">
+        <button class="filter__btn active" data-filter="all">All</button>
+        <button class="filter__btn" data-filter="js">JavaScript</button>
+        <button class="filter__btn" data-filter="api">API / Fetch</button>
+        <button class="filter__btn" data-filter="ui">UI / Design</button>
+      </div>
+
+      <div class="projects__grid" id="projectsGrid">
+
+        <!-- Project 1: E-commerce -->
+        <article class="project-card reveal-fade-up" data-category="js ui">
+          <div class="project-card__visual">
+            <div class="project-card__mockup mockup--ecom">
+              <div class="mockup__bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mockup__content">
+                <div class="mockup__header"></div>
+                <div class="mockup__grid">
+                  <div class="mockup__card"></div>
+                  <div class="mockup__card"></div>
+                  <div class="mockup__card"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--sm btn--ghost" title="Live Demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+              <a href="#" class="btn btn--sm btn--ghost" title="GitHub Repo">
+                <i class="fa-brands fa-github"></i> Code
+              </a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__meta">
+              <span class="project__badge">JavaScript</span>
+              <span class="project__badge">UI/UX</span>
+            </div>
+            <h3 class="project-card__title">ShopFlow E-Commerce</h3>
+            <p class="project-card__desc">
+              Full shopping cart experience with product filtering, dynamic basket logic,
+              local storage persistence and checkout flow — zero frameworks.
+            </p>
+            <div class="project-card__tech">
+              <span>HTML</span><span>CSS</span><span>Vanilla JS</span><span>LocalStorage</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Weather App -->
+        <article class="project-card reveal-fade-up delay-1" data-category="api js">
+          <div class="project-card__visual">
+            <div class="project-card__mockup mockup--weather">
+              <div class="mockup__bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mockup__content">
+                <div class="weather__temp">24°</div>
+                <div class="weather__city">Karachi</div>
+                <div class="weather__icon">☀️</div>
+              </div>
+            </div>
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--sm btn--ghost">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+              <a href="#" class="btn btn--sm btn--ghost">
+                <i class="fa-brands fa-github"></i> Code
+              </a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__meta">
+              <span class="project__badge">API</span>
+              <span class="project__badge">JavaScript</span>
+            </div>
+            <h3 class="project-card__title">WeatherNow App</h3>
+            <p class="project-card__desc">
+              Real-time weather app using OpenWeatherMap API. Search any city, see
+              live temperature, humidity, wind speed, and 5-day forecasts.
+            </p>
+            <div class="project-card__tech">
+              <span>Fetch API</span><span>JSON</span><span>Async/Await</span><span>CSS Grid</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Dashboard -->
+        <article class="project-card reveal-fade-up delay-2" data-category="js ui">
+          <div class="project-card__visual">
+            <div class="project-card__mockup mockup--dash">
+              <div class="mockup__bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mockup__content">
+                <div class="dash__sidebar"></div>
+                <div class="dash__main">
+                  <div class="dash__chart"></div>
+                  <div class="dash__cards">
+                    <div></div>
+                    <div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--sm btn--ghost">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+              <a href="#" class="btn btn--sm btn--ghost">
+                <i class="fa-brands fa-github"></i> Code
+              </a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__meta">
+              <span class="project__badge">Dashboard</span>
+              <span class="project__badge">Charts</span>
+            </div>
+            <h3 class="project-card__title">Analytics Dashboard</h3>
+            <p class="project-card__desc">
+              Admin dashboard with live data visualization using Chart.js,
+              dark/light mode toggle, and responsive sidebar navigation.
+            </p>
+            <div class="project-card__tech">
+              <span>JS</span><span>Chart.js</span><span>CSS Variables</span><span>DOM</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: GitHub Finder -->
+        <article class="project-card reveal-fade-up delay-3" data-category="api">
+          <div class="project-card__visual">
+            <div class="project-card__mockup mockup--github">
+              <div class="mockup__bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mockup__content">
+                <div class="gh__avatar"></div>
+                <div class="gh__info">
+                  <div class="gh__name"></div>
+                  <div class="gh__stats">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--sm btn--ghost">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+              <a href="#" class="btn btn--sm btn--ghost">
+                <i class="fa-brands fa-github"></i> Code
+              </a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__meta">
+              <span class="project__badge">API</span>
+              <span class="project__badge">Fetch</span>
+            </div>
+            <h3 class="project-card__title">GitHub Profile Finder</h3>
+            <p class="project-card__desc">
+              Search any GitHub user and instantly see their profile, repos, followers,
+              and pinned projects using the GitHub REST API.
+            </p>
+            <div class="project-card__tech">
+              <span>GitHub API</span><span>Fetch</span><span>Async JS</span><span>CSS</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5: Task Manager -->
+        <article class="project-card reveal-fade-up delay-1" data-category="js ui">
+          <div class="project-card__visual">
+            <div class="project-card__mockup mockup--task">
+              <div class="mockup__bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mockup__content">
+                <div class="task__item task--done"><span>✓</span> Design UI</div>
+                <div class="task__item task--done"><span>✓</span> Add JS Logic</div>
+                <div class="task__item"><span>○</span> Deploy app</div>
+              </div>
+            </div>
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--sm btn--ghost">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+              <a href="#" class="btn btn--sm btn--ghost">
+                <i class="fa-brands fa-github"></i> Code
+              </a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__meta">
+              <span class="project__badge">JavaScript</span>
+              <span class="project__badge">UI</span>
+            </div>
+            <h3 class="project-card__title">TaskFlow Manager</h3>
+            <p class="project-card__desc">
+              Drag-and-drop task manager with categories, priority labels,
+              localStorage sync and smooth animations.
+            </p>
+            <div class="project-card__tech">
+              <span>JS</span><span>Drag & Drop API</span><span>LocalStorage</span><span>CSS</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 6: React App -->
+        <article class="project-card reveal-fade-up delay-2" data-category="api js ui">
+          <div class="project-card__visual">
+            <div class="project-card__mockup mockup--react">
+              <div class="mockup__bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mockup__content">
+                <div class="react__logo">⚛</div>
+                <div class="react__label">React App</div>
+                <div class="react__comp">
+                  <div></div>
+                  <div></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--sm btn--ghost">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+              <a href="#" class="btn btn--sm btn--ghost">
+                <i class="fa-brands fa-github"></i> Code
+              </a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__meta">
+              <span class="project__badge">React</span>
+              <span class="project__badge">API</span>
+            </div>
+            <h3 class="project-card__title">MovieHub React App</h3>
+            <p class="project-card__desc">
+              Browse and search movies with TMDB API. Built with React hooks,
+              useState/useEffect, component architecture, and Tailwind styling.
+            </p>
+            <div class="project-card__tech">
+              <span>React</span><span>Hooks</span><span>TMDB API</span><span>Tailwind</span>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /projects__grid -->
+    </div>
+  </section>
+
+  <!-- ════════ CONTACT ════════ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section__header reveal-fade-up">
+        <span class="section__tag">Get In Touch</span>
+        <h2 class="section__title">Let's Work Together</h2>
+        <p class="section__desc">
+          I'm open to internships, freelance projects, and full-time roles.
+          Drop me a message below — it goes directly to my email, and I'll reply within 24 hours.
+        </p>
+      </div>
+
+      <div class="contact__layout">
+        <div class="contact__info reveal-fade-right">
+          <div class="contact__card">
+            <div class="contact__info-item">
+              <div class="contact__icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:suleman1912004@gmail.com">suleman1912004@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact__info-item">
+              <div class="contact__icon"><i class="fa-brands fa-github"></i></div>
+              <div>
+                <strong>GitHub</strong>
+                <a href="https://github.com/SulemanAhmed-git" target="_blank">github.com/SulemanAhmed-git</a>
+              </div>
+            </div>
+            <div class="contact__info-item">
+              <div class="contact__icon"><i class="fa-brands fa-linkedin"></i></div>
+              <div>
+                <strong>LinkedIn</strong>
+                <a href="https://www.linkedin.com/in/suleman-ahmed-61113a294/"
+                  target="_blank">linkedin.com/in/suleman-ahmed</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__social">
+            <a href="https://github.com/SulemanAhmed-git" target="_blank" class="social__btn" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/suleman-ahmed-61113a294/" target="_blank" class="social__btn"
+              aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact__form reveal-fade-left delay-1" id="contactForm" novalidate>
+          <div class="form__row">
+            <div class="form__group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="name" />
+              <span class="form__error" id="nameError"></span>
+            </div>
+            <div class="form__group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" autocomplete="email" />
+              <span class="form__error" id="emailError"></span>
+            </div>
+          </div>
+          <div class="form__group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Internship Opportunity / Freelance Project" />
+            <span class="form__error" id="subjectError"></span>
+          </div>
+          <div class="form__group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity..."></textarea>
+            <span class="form__error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg btn--full magnetic" id="submitBtn">
+            <span class="btn__text">Send Message</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M22 2L11 13M22 2L15 22 11 13 2 9l20-7z" />
+            </svg>
+          </button>
+          <div class="form__success" id="formSuccess">
+            <i class="fa-solid fa-circle-check"></i>
+            Message sent! I'll get back to you shortly.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ FOOTER ════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <a href="#hero" class="nav__logo">
+          <span class="logo-bracket">&lt;</span>Suleman Ahmed<span class="logo-slash">/</span><span
+            class="logo-bracket">&gt;</span>
+        </a>
+        <p class="footer__copy">
+          Designed & Built with <span class="heart">♥</span> by Suleman Ahmed
+        </p>
+        <div class="footer__links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
